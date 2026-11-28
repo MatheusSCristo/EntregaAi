@@ -302,7 +302,7 @@ Acordo completo: [`sprints/0/proposta.md`](sprints/0/proposta.md#5-acordo-de-pro
 - [ ] `Dockerfile` + `docker-compose.yml`
 - [ ] `docs/dora.md` com as 5 métricas e método
 - [ ] Segundo incremento
-- [ ] Vídeo 5 min
+- [x] [Vídeo da Sprint 2 — demonstração narrada (5 min)](https://drive.google.com/file/d/1p0ql5QavlpvXL4on06EkV4wpNzvL8Sb3/view?usp=drive_link)
 
 ### Sprint 3
 - [ ] `docs/vsm.md` com tempos medidos
